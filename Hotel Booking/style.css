@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Bree Serif:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.home-bg-image {
+    background-image: url("https://assets.ccbp.in/frontend/static-website/flats-list-bg.png");
+    background-size: cover;
+    height: 100vh;
+}
+
+.home-card-container {
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: center;
+    padding: 29px;
+}
+
+.home-h1 {
+    color: #f19116;
+    font-size: 25px;
+    font-family: "Bree Serif";
+}
+
+.home-p {
+    color: #7b8794;
+    font-weight: bold;
+    font-family: "Bree Serif";
+}
+
+.button {
+    color: white;
+    background-color: #f19116;
+    height: 30px;
+    width: 128px;
+    border-radius: 5px;
+    border-width: 0px;
+}
+
+.flst-bg-color {
+    background-color: #222222;
+    background-size: cover;
+    height: 100vh;
+}
+
+.list-h1 {
+    color: #f19116;
+    font-size: 25px;
+    font-family: "Bree Serif";
+    padding-top: 30px;
+    margin-left: 15px;
+}
+
+.flat-list-card-comtainer {
+    background-color: white;
+    border-radius: 7px;
+    margin: 15px;
+}
+
+.flat-list-image {
+    width: 100px;
+    height: 200px;
+}
+
+.flat-list-h {
+    color: #0f0e46;
+    font-weight: bold;
+    font-family: "Bree Serif";
+    font-size: 28px;
+}
+
+.flat-list-p {
+    color: #7b8794;
+    font-family: "Bree Serif";
+}
+
+.flat-list-card-padding {
+    padding: 10px;
+}
+
+.flat-list-button {
+    color: white;
+    background-color: #f19116;
+    height: 35px;
+    width: 110px;
+    border-radius: 5px;
+    border-width: 0px;
+    margin: 15px;
+}
+
+.bhk-bg-image {
+    width: 100vw;
+    height: 30vh;
+}
+
+.bhk-card-container {
+    background-color: #222222;
+    height: 70vh;
+}
+
+.bhk-page-h1 {
+    color: #f19116;
+    font-family: "Bree Serif";
+    font-size: 28px;
+    padding-top: 20px;
+    margin-left: 15px;
+}
+
+.location-image {
+    height: 30px;
+    width: 30px;
+    margin: 15px;
+    text-align: center;
+    padding-bottom: 0px;
+}
+
+.bhk-page-p {
+    color: white;
+    font-family: "Bree Serif";
+    padding-top: 15px;
+}
+
+.bhk-page-h2 {
+    color: #f19116;
+    font-family: "Bree Serif";
+    font-size: 28px;
+    margin: 15px;
+}
+
+.bhk-page-p2 {
+    color: white;
+    font-family: "Bree Serif";
+    margin: 15px;
+}
+
+.bhk-button {
+    color: white;
+    background-color: #f19116;
+    height: 35px;
+    width: 110px;
+    border-radius: 5px;
+    border-width: 0px;
+    margin: 10px;
+}
